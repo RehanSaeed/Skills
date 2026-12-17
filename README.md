@@ -1,8 +1,8 @@
-# Skills
+# 🧩 Skills
 
 Reusable agent skills for GitHub Copilot.
 
-## Install
+## 🚀 Install
 
 Requires [GitHub CLI](https://cli.github.com/) 2.90.0 or later.
 Review the skill, then choose an installation scope:
@@ -19,7 +19,7 @@ gh skill install RehanSaeed/Skills catch-up --agent github-copilot --scope proje
 
 Start a new Copilot session after installing.
 
-## Available skills
+## 📚 Available skills
 
 | Skill | Description |
 | --- | --- |
