@@ -16,6 +16,26 @@ Review the skill before installing it. The `skills` directory here is a
 distribution layout, not an automatically discovered Copilot installation.
 Nothing is installed into your personal skills directory by cloning this repo.
 
+After reviewing a local checkout, use the [PowerShell installer](install.ps1)
+with GitHub CLI 2.90.0 or later. Run it from the repository where you want the
+skill installed; it installs from the script's checkout, not from `main`:
+
+```powershell
+# Repository scope (default): run from your target repository
+& C:\src\Skills\install.ps1
+
+# Personal scope: explicitly opt in
+& C:\src\Skills\install.ps1 -Scope user
+
+# Preview without installing
+& C:\src\Skills\install.ps1 -WhatIf
+```
+
+Replace `C:\src\Skills` with your checkout path. The installer uses `gh skill`
+for discovery, copying the complete package, and existing-install confirmation;
+it never passes `--force`. Use `-Skill catch-up` to select a skill explicitly.
+It requires PowerShell and does not change execution policy or install tools.
+
 With GitHub CLI 2.90.0 or later, preview it and choose **one** installation scope:
 
 ```shell
@@ -62,6 +82,13 @@ gh skill publish --dry-run
 
 This validates skill packaging without publishing a release or installing it.
 It is not a behavioral test of the agent or a guarantee of tool permissions.
+
+Run the installer's dependency-free PowerShell tests (including a real install
+into an isolated temporary repository):
+
+```powershell
+.\tests\install.Tests.ps1
+```
 
 ## License and provenance
 
