@@ -4,20 +4,8 @@ Reusable agent skills for GitHub Copilot.
 
 ## Install
 
-Requires [GitHub CLI](https://cli.github.com/) 2.90.0 or later. Review a skill
-before installing:
-
-```shell
-gh skill preview RehanSaeed/Skills catch-up
-
-# Install across your local projects
-gh skill install RehanSaeed/Skills catch-up --agent github-copilot --scope user
-
-# Or install only in the current repository
-gh skill install RehanSaeed/Skills catch-up --agent github-copilot --scope project
-```
-
-Alternatively, clone this repo and use the PowerShell installer:
+Requires PowerShell and [GitHub CLI](https://cli.github.com/) 2.90.0 or later.
+Clone this repo, review the skill, and use the PowerShell installer:
 
 ```powershell
 git clone https://github.com/RehanSaeed/Skills.git
