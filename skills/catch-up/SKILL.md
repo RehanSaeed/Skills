@@ -119,6 +119,8 @@ action into permission for the entire workflow.
 
 ## 4. Give a 15-second plain-English summary
 
+Use emoji to make your responses more readable.
+
 Lead with **DROP** or **CONTINUE** and the reason. No commit-log dump or
 diff-by-diff narration. Use:
 
